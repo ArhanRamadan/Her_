@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selamat Ulang Tahun, Anggi 🕯️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Parisienne&family=Figtree:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="is-locked">
+
+  <!-- ============ GERBANG PERTANYAAN ============ -->
+  <!-- Isi jawaban yang benar di LOCK_QUESTIONS, dalam script.js -->
+  <div class="lock-screen" id="lockScreen">
+    <div class="lock-card" id="lockCard">
+      <p class="lock-icon">🔒</p>
+      <p class="lock-progress" id="lockProgress">Pertanyaan 1 dari 3</p>
+      <div class="lock-dots" id="lockDots"></div>
+      <h2 class="lock-title" id="lockQuestion">Tanggal?</h2>
+      <form id="lockForm" autocomplete="off">
+        <input type="text" id="lockInput" class="lock-input" placeholder="contoh: 14 Februari 2024"
+          aria-label="Jawaban" />
+        <button type="submit" class="lock-submit" id="lockSubmitBtn">Lanjut</button>
+      </form>
+      <p class="lock-error hidden" id="lockError">Coba lagi ya, belum tepat 🤍</p>
+    </div>
+  </div>
+
+  <!-- ============ ISI HALAMAN ============ -->
+  <div id="siteContent">
+
+    <!-- Latar bintang & lampu ambient, dibuat otomatis lewat script.js -->
+    <div class="sky" id="sky" aria-hidden="true"></div>
+
+    <main>
+
+      <!-- ============ HERO ============ -->
+      <section class="hero">
+        <p class="eyebrow reveal">untuk kamu</p>
+        <h1 class="hero-title reveal">
+          Selamat Ulang Tahun
+          <span class="hero-name">Anggi</span>
+        </h1>
+        <p class="hero-sub reveal">
+          Semoga hari ini secerah senyummu, dan kedepannya semakin baik bagimu.
+        </p>
+        <a href="#surat" class="cta reveal">Buka kejutannya ↓</a>
+
+        <div class="hero-glow" aria-hidden="true"></div>
+      </section>
+
+      <!-- ============ SURAT / ENVELOPE ============ -->
+      <section class="section" id="surat">
+        <p class="eyebrow-script reveal">sepucuk surat</p>
+        <h2 class="section-title reveal">Sebelum lilinnya menyala</h2>
+
+        <div class="letter-stage reveal">
+
+          <!-- Amplop -->
+          <div class="envelope" id="envelope">
+            <div class="envelope-flap"></div>
+            <div class="envelope-body">
+              <div class="envelope-seal">A</div>
+            </div>
+            <button class="envelope-btn" id="openEnvelopeBtn" aria-expanded="false">
+              Ketuk amplopnya
+            </button>
+          </div>
+
+          <!-- Isi surat (muncul setelah amplop dibuka) -->
+          <!-- Ganti isi surat di bawah ini sesuai cerita kalian berdua -->
+          <article class="letter-card hidden" id="letterCard">
+            <p class="letter-quote">“</p>
+            <p>Anggi sayang,</p>
+            <p>
+              Selamat ulang tahun. Di hari yang spesial ini aku cuma mau bilang:
+              makasih sudah jadi Anggi .
+            </p>
+            <p>
+              Semoga tahun ini membawa semua hal baik yang kamu pantas dapatkan:
+              kesehatan, ketenangan, dan lebih banyak alasan untuk tersenyum
+              lebar .
+            </p>
+            <p>
+              kata katamu:
+            </p>
+            <p>
+              "Klo aku sesimple, yg g ngerugiin dirimu, bohong dan selingkuh. Aman aja yang"
+            </p>
+            <p>
+              akan ku ingat dengan baik
+            </p>
+            <p>
+              tentang mu:
+            </p>
+            <p>
+              "She love music she that she even set aside time for it, her favor is Taylor Swift, she love music so much
+              that she even know recently released song"
+            </p>
+            <p>
+              "And she really have curiosity about anything she looks cute when we practice English together,"
+            </p>
+            <p>
+              "She likes meet new people and she really like to go to greetings party"
+            </p>
+            <p>
+              "She like yellow even though she barely use them"
+            </p>
+            <p>
+              adalah hal yang selalu indah di ingatanku.
+            </p>
+            <p>
+              walau begitu banyak rintangan yang kamu hadapi :
+            </p>
+            <p>
+              "Masalah 1 : Selasa 19 Mei 2026, 16:05
+              Just give up on me, i was struggle rn;("
+            </p>
+            <p>
+              You still brave your self to come back and tell me:
+            </p>
+            <p>
+              "She text me back on 25 alhamdulillah ya allah"
+            </p>
+            <p>
+              not just once it happen:
+            </p>
+            <p>
+              "Jumat, 29 Mei 2026, Just give up, stop bothering me🙂"
+            </p>
+            <p>
+              but you still brave to come back and tell me what you feel .
+
+            </p>
+            <p>
+              "All I want Its not you to give me your attention for me, spare your time for me, stay with me, or mybe
+              come back to me, All I want is you to be happy no mather what is means I want you to find someone who will
+              see you always as I do now, who will treat you with all the love you deserve from me, "
+            </p>
+            <p>
+              I hope you remember that pharase,
+            </p>
+            <p>
+              and now we face this:
+            </p>
+            <p>
+              "1 juli dia ngilang lagii tapi keknya karna hpnya dan chat terakhirnya itu Alhamdulillah
+              Gara gara saya cuman read kah?,
+              22:41 jam terakhir dia online;)"
+            </p>
+            <p>
+              I know we can face this to,
+              Lets be together until I could make your way home
+              hope you stay healthy and happy, and I will always be here for you, no matter what happens.
+            </p>
+
+            <p>Makasih sudah ada, sudah sabar, dan sudah jadi kamu.</p>
+            <p class="letter-closing">Selamat bertambah usia, sayang.</p>
+            <p class="letter-sign">— Han</p>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- ============ ALASAN ============ -->
+      <section class="section">
+        <p class="eyebrow-script reveal">beberapa alasan</p>
+        <h2 class="section-title reveal">Kenapa hari ini layak dirayakan</h2>
+
+        <div class="reasons-grid">
+          <div class="reason-card reveal">
+            <span class="reason-mark">✦</span>
+            <p>Caramu ketawa yang bikin ruangan ikut cerah.</p>
+          </div>
+          <div class="reason-card reveal">
+            <span class="reason-mark">✦</span>
+            <p>Caramu peduli, bahkan di hal-hal kecil.</p>
+          </div>
+          <div class="reason-card reveal">
+            <span class="reason-mark">✦</span>
+            <p>Kesabaranmu yang rasanya nggak ada habisnya.</p>
+          </div>
+          <div class="reason-card reveal">
+            <span class="reason-mark">✦</span>
+            <p>Cara kamu mikirin orang lain duluan.</p>
+          </div>
+          <div class="reason-card reveal">
+            <span class="reason-mark">✦</span>
+            <p>Semangatmu yang selalu nular ke aku.</p>
+          </div>
+          <div class="reason-card reveal">
+            <span class="reason-mark">✦</span>
+            <p>Karena kamu, ya kamu apa adanya.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ KUE & LILIN ============ -->
+      <section class="section">
+        <p class="eyebrow-script reveal">waktunya bikin harapan</p>
+        <h2 class="section-title reveal">Tiup lilinnya, satu-satu</h2>
+        <p class="section-sub reveal">Ketuk tiap lilin, atau tiup semuanya sekaligus.</p>
+
+        <div class="cake-stage reveal">
+          <div class="cake" id="cake">
+            <div class="candles" id="candles">
+              <div class="candle" data-candle>
+                <span class="smoke"></span>
+                <span class="flame"></span>
+                <span class="stick"></span>
+              </div>
+              <div class="candle" data-candle>
+                <span class="smoke"></span>
+                <span class="flame"></span>
+                <span class="stick"></span>
+              </div>
+              <div class="candle" data-candle>
+                <span class="smoke"></span>
+                <span class="flame"></span>
+                <span class="stick"></span>
+              </div>
+              <div class="candle" data-candle>
+                <span class="smoke"></span>
+                <span class="flame"></span>
+                <span class="stick"></span>
+              </div>
+              <div class="candle" data-candle>
+                <span class="smoke"></span>
+                <span class="flame"></span>
+                <span class="stick"></span>
+              </div>
+            </div>
+            <div class="cake-top"></div>
+            <div class="cake-drip" aria-hidden="true"></div>
+            <div class="cake-body"></div>
+            <div class="cake-plate"></div>
+          </div>
+
+          <button class="blow-btn" id="blowAllBtn">Tiup semua lilin 🕯️</button>
+
+          <p class="wish hidden" id="wishText">
+            Semoga semua harapanmu tahun ini terkabul. 🤍
+          </p>
+        </div>
+      </section>
+
+      <!-- ============ MOMEN (opsional, boleh diisi foto asli) ============ -->
+      <section class="section">
+        <p class="eyebrow-script reveal">momen kita</p>
+        <h2 class="section-title reveal">Tempat buat kenangan kita</h2>
+        <p class="section-sub reveal">Sedikit potongan kenangan kita berdua.</p>
+
+        <div class="polaroids">
+          <figure class="polaroid reveal">
+            <img src="foto/foto1.jpg" alt="Foto Anggi" loading="lazy" />
+          </figure>
+          <figure class="polaroid reveal">
+            <img src="foto/foto2.jpg" alt="Momen video call bareng Anggi" loading="lazy" />
+          </figure>
+          <figure class="polaroid reveal">
+            <img src="foto/foto3.jpg" alt="Foto berdua" loading="lazy" />
+          </figure>
+        </div>
+      </section>
+
+      <!-- ============ PENUTUP ============ -->
+      <footer class="footer">
+        <p class="footer-line reveal">Selamat ulang tahun, Anggi.</p>
+        <p class="footer-sub reveal">Aku sayang kamu — hari ini, besok, dan seterusnya.</p>
+        <p class="footer-sign reveal">dibuat dengan sayang, oleh Han</p>
+      </footer>
+
+    </main>
+
+  </div><!-- /siteContent -->
+
+  <script src="script.js"></script>
+</body>
+
+</html>
